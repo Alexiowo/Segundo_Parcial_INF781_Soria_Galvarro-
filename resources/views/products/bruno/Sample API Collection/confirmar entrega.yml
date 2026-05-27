@@ -1,0 +1,21 @@
+info:
+  name: confirmar entrega
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://127.0.0.1:8000/api/deliveries/1/confirm
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Authorization
+      value: Bearer 1|GUX1DsMKqBkQsKGzfnVnXEcNQbKe1acR9p3gWqIUf5c7eb12
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: This request retrieves a list of users from the JSONPlaceholder API.

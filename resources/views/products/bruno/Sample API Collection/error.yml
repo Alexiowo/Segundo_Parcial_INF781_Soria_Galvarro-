@@ -1,0 +1,21 @@
+info:
+  name: error
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://127.0.0.1:8000/api/deliveries/1/confirm
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Authorization
+      value: Bearer 5|Pfry7SXyyQcdw7i7Dw0SwGLunKzXS0FExBvUmOwrecfe8e4b
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: This request retrieves a list of users from the JSONPlaceholder API.
